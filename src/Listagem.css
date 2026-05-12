@@ -1,0 +1,230 @@
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 48px 20px;
+  background: linear-gradient(145deg, #fce4ec 0%, #fdf6f8 45%, #f8e8f0 100%);
+}
+
+.tabela {
+  width: 100%;
+  max-width: 860px;
+  background: #ffffff;
+  padding: 36px;
+  border-radius: 24px;
+  box-shadow:
+    0 2px 4px rgba(181, 82, 122, 0.06),
+    0 20px 48px rgba(181, 82, 122, 0.13);
+  border-top: 4px solid #c96b96;
+  animation: fadeIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.tabela-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.tabela-header-icon {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, #b5527a, #d4789e);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 14px rgba(181, 82, 122, 0.3);
+}
+
+.tabela-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2d1a22;
+  letter-spacing: -0.3px;
+}
+
+.tabela-header p {
+  font-size: 0.82rem;
+  color: #9e7b8a;
+  margin-top: 2px;
+}
+
+.formulario {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+  background: #fdf8fa;
+  padding: 16px;
+  border-radius: 14px;
+  border: 1.5px solid #f0d6e0;
+}
+
+.formulario input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1.5px solid #f0d6e0;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.875rem;
+  color: #2d1a22;
+  background: #ffffff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+}
+
+.formulario input:focus {
+  border-color: #c96b96;
+  box-shadow: 0 0 0 3px rgba(201, 107, 150, 0.14);
+}
+
+.formulario input::placeholder {
+  color: #c9a8b8;
+}
+
+.formulario button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #b5527a, #d4789e);
+  color: white;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.15s, box-shadow 0.2s;
+  white-space: nowrap;
+  letter-spacing: 0.03em;
+}
+
+.formulario button:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(181, 82, 122, 0.35);
+}
+
+.formulario button:active {
+  transform: translateY(0);
+}
+
+.table-wrapper {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1.5px solid #f0d6e0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead tr {
+  background: linear-gradient(135deg, #7a2f50, #b5527a);
+  color: #ffffff;
+}
+
+thead td {
+  padding: 13px 16px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  text-align: center;
+  border: none;
+  font-family: 'DM Sans', sans-serif;
+}
+
+tbody tr {
+  border-bottom: 1px solid #fce8f0;
+  transition: background 0.15s;
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background: #fef0f5;
+}
+
+tbody td {
+  padding: 13px 16px;
+  text-align: center;
+  font-size: 0.875rem;
+  color: #4a2535;
+  border: none;
+}
+
+tbody tr:nth-child(even) {
+  background: #fdf8fa;
+}
+
+tbody tr:nth-child(even):hover {
+  background: #fef0f5;
+}
+
+.badge-ano {
+  display: inline-block;
+  padding: 3px 12px;
+  background: #fce4ec;
+  color: #b5527a;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.editar,
+.excluir {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  transition: background 0.15s, transform 0.1s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.editar:hover {
+  background: #fce4ec;
+  transform: scale(1.1);
+}
+
+.excluir:hover {
+  background: #fee2e2;
+  transform: scale(1.1);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 48px 20px;
+  color: #c9a8b8;
+}
+
+.empty-state span {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.empty-state p {
+  font-size: 0.9rem;
+}
